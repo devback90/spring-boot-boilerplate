@@ -1,13 +1,14 @@
 package com.nexsol.tpa.core.api.config;
 
-import com.nexsol.tpa.core.error.CoreErrorLevel;
-import com.nexsol.tpa.core.error.CoreException;
+import java.lang.reflect.Method;
+
 import org.jspecify.annotations.Nullable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.aop.interceptor.AsyncUncaughtExceptionHandler;
 
-import java.lang.reflect.Method;
+import com.nexsol.tpa.core.error.CoreErrorLevel;
+import com.nexsol.tpa.core.error.CoreException;
 
 public class AsyncExceptionHandler implements AsyncUncaughtExceptionHandler {
 
@@ -30,10 +31,8 @@ public class AsyncExceptionHandler implements AsyncUncaughtExceptionHandler {
                     log.info("CoreException : {}", e.getMessage(), e);
                     break;
             }
-        }
-        else {
+        } else {
             log.error("Exception : {}", e.getMessage(), e);
         }
     }
-
 }

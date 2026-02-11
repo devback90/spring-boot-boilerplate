@@ -6,11 +6,9 @@ import jakarta.persistence.Entity;
 @Entity
 public class ExampleEntity extends BaseEntity {
 
-    @Column
-    private String exampleColumn;
+    @Column private String exampleColumn;
 
-    public ExampleEntity() {
-    }
+    public ExampleEntity() {}
 
     public ExampleEntity(String exampleColumn) {
         this.exampleColumn = exampleColumn;
@@ -19,5 +17,4 @@ public class ExampleEntity extends BaseEntity {
     public String getExampleColumn() {
         return exampleColumn;
     }
-
 }

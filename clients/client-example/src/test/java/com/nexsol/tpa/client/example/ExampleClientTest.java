@@ -2,11 +2,11 @@ package com.nexsol.tpa.client.example;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import feign.RetryableException;
+import org.junit.jupiter.api.Test;
 
 import com.nexsol.tpa.client.ClientExampleContextTest;
 
-import org.junit.jupiter.api.Test;
+import feign.RetryableException;
 
 public class ExampleClientTest extends ClientExampleContextTest {
 
@@ -20,10 +20,8 @@ public class ExampleClientTest extends ClientExampleContextTest {
     public void shouldBeThrownExceptionWhenExample() {
         try {
             exampleClient.example("HELLO!");
-        }
-        catch (Exception e) {
+        } catch (Exception e) {
             assertThat(e).isExactlyInstanceOf(RetryableException.class);
         }
     }
-
 }

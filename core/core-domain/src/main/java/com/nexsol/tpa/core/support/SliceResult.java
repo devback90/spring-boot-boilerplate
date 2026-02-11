@@ -21,5 +21,4 @@ public class SliceResult<T> {
     public boolean hasNext() {
         return hasNext;
     }
-
 }

@@ -11,20 +11,17 @@ public record SortPage(int page, int size, Sort sort) {
 
     // 방향 개념 (SortPage 내부로 이동)
     public enum Direction {
-
-        ASC, DESC;
+        ASC,
+        DESC;
 
         public boolean isAscending() {
             return this == ASC;
         }
-
     }
 
     public SortPage {
-        if (page < 0)
-            page = 0;
-        if (size < 1)
-            size = 10;
+        if (page < 0) page = 0;
+        if (size < 1) size = 10;
     }
 
     public long offset() {

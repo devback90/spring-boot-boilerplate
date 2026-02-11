@@ -1,8 +1,8 @@
 package com.nexsol.tpa.client.example;
 
-import com.nexsol.tpa.client.example.model.ExampleClientResult;
-
 import org.springframework.stereotype.Component;
+
+import com.nexsol.tpa.client.example.model.ExampleClientResult;
 
 @Component
 public class ExampleClient {
@@ -17,5 +17,4 @@ public class ExampleClient {
         ExampleRequestDto request = new ExampleRequestDto(exampleParameter);
         return exampleApi.example(request).toResult();
     }
-
 }

@@ -8,5 +8,4 @@ public class CoreApiApplicationTest extends ContextTest {
     public void shouldBeLoadedContext() {
         // it should be passed
     }
-
 }

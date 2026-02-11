@@ -27,5 +27,4 @@ public class CoreException extends RuntimeException {
         this.errorType = errorType;
         this.data = data;
     }
-
 }
